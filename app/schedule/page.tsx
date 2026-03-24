@@ -29,7 +29,7 @@ const categoryBorderColor: Record<string, string> = {
 
 function ClassCard({ cls }: { cls: ScheduleClass }) {
   const colors = categoryColors[cls.category] ?? categoryColors.pilates;
-  const borderColor = categoryBorderColor[cls.category] ?? '#c9a35d';
+  const borderColor = categoryBorderColor[cls.category] ?? '#BFA170';
   return (
     <div
       className="rounded-xl p-4 hover:shadow-md transition-shadow duration-200"
@@ -64,7 +64,7 @@ function ClassCard({ cls }: { cls: ScheduleClass }) {
       <div className="mt-3 flex items-center justify-between">
         <p className="text-xs">
           {cls.spotsLeft <= 3 ? (
-            <span style={{ color: '#e8d5a8', fontWeight: 500 }}>
+            <span style={{ color: '#D4BFA0', fontWeight: 500 }}>
               {cls.spotsLeft} spots left
             </span>
           ) : (
@@ -76,7 +76,7 @@ function ClassCard({ cls }: { cls: ScheduleClass }) {
         <Link
           href={`/book?service=${cls.serviceId}`}
           className="text-xs font-medium transition-colors"
-          style={{ color: '#c9a35d' }}
+          style={{ color: '#BFA170' }}
         >
           Book →
         </Link>
@@ -102,7 +102,7 @@ export default function SchedulePage() {
         <div className="max-w-7xl mx-auto text-center">
           <p
             className="text-sm font-semibold uppercase tracking-[0.2em] mb-3"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             Weekly Schedule
           </p>
@@ -124,7 +124,7 @@ export default function SchedulePage() {
         className="sticky top-16 z-40 shadow-sm"
         style={{
           backgroundColor: '#1c1008',
-          borderBottom: '1px solid rgba(201,163,93,0.18)',
+          borderBottom: '1px solid rgba(191,161,112,0.18)',
         }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex gap-2 overflow-x-auto scrollbar-hide">
@@ -135,11 +135,11 @@ export default function SchedulePage() {
               className="flex-shrink-0 px-5 py-2 rounded-full text-sm font-medium transition-all duration-200"
               style={
                 activeCategory === cat
-                  ? { backgroundColor: '#c9a35d', color: '#0d0804' }
+                  ? { backgroundColor: '#BFA170', color: '#0d0804' }
                   : {
-                      backgroundColor: 'rgba(201,163,93,0.08)',
+                      backgroundColor: 'rgba(191,161,112,0.08)',
                       color: 'rgba(245,240,232,0.65)',
-                      border: '1px solid rgba(201,163,93,0.15)',
+                      border: '1px solid rgba(191,161,112,0.15)',
                     }
               }
             >
@@ -157,7 +157,7 @@ export default function SchedulePage() {
               <div key={day}>
                 <div
                   className="text-center mb-4 pb-3"
-                  style={{ borderBottom: '1px solid rgba(201,163,93,0.18)' }}
+                  style={{ borderBottom: '1px solid rgba(191,161,112,0.18)' }}
                 >
                   <p
                     className="font-semibold"
@@ -196,11 +196,11 @@ export default function SchedulePage() {
                 className="flex-shrink-0 px-4 py-2 rounded-full text-sm font-medium transition-all"
                 style={
                   activeDay === day
-                    ? { backgroundColor: '#c9a35d', color: '#0d0804' }
+                    ? { backgroundColor: '#BFA170', color: '#0d0804' }
                     : {
-                        backgroundColor: 'rgba(201,163,93,0.08)',
+                        backgroundColor: 'rgba(191,161,112,0.08)',
                         color: 'rgba(245,240,232,0.65)',
-                        border: '1px solid rgba(201,163,93,0.15)',
+                        border: '1px solid rgba(191,161,112,0.15)',
                       }
                 }
               >
@@ -214,7 +214,7 @@ export default function SchedulePage() {
                 className="text-center py-16"
                 style={{ color: 'rgba(245,240,232,0.55)' }}
               >
-                <p className="text-4xl mb-3" style={{ color: '#c9a35d' }}>◇</p>
+                <p className="text-4xl mb-3" style={{ color: '#BFA170' }}>◇</p>
                 <p>No classes scheduled for {activeDay}</p>
               </div>
             ) : (
@@ -241,7 +241,7 @@ export default function SchedulePage() {
         <Link
           href="/book"
           className="inline-flex items-center justify-center px-8 py-4 rounded-full font-medium transition-colors shadow-md"
-          style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+          style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
         >
           Book a Private Session
         </Link>

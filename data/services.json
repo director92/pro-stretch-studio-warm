@@ -1,159 +1,142 @@
 [
     {
-        "id":  "assisted-stretching",
-        "name":  "Initial Consultation \u0026 Assisted Stretching",
-        "category":  "private",
-        "description":  "Your first session includes a full evaluation + hands-on assisted stretching therapy. Personalized to your goals and mobility needs. Price includes assessment + full session.",
-        "duration":  60,
-        "instructors":  [
-                            "diana-cherkashin"
-                        ],
-        "price":  160,
-        "icon":  "🤸"
+        "id": "assisted-stretching-initial",
+        "name": "Assisted Stretching – Initial Consultation",
+        "category": "private",
+        "description": "This one-on-one session is designed to assess your mobility, posture, movement patterns, and areas of tension or imbalance. Based on your needs and goals, we'll combine personalized assisted stretching, mobility work, and functional training to help you move better, feel better, and prevent injuries. Whether you're recovering from an injury, dealing with chronic stiffness, or simply looking to optimize your body, this tailored session sets the foundation for long-term progress. Includes a full assessment, hands-on work, and a personalized plan moving forward. Receipts available for insurance reimbursement.",
+        "duration": 75,
+        "instructors": ["diana-cherkashin"],
+        "price": 160,
+        "icon": "🤸"
     },
     {
-        "id":  "rehabilitation",
-        "name":  "Rehabilitation",
-        "category":  "private",
-        "description":  "Targeted exercise and assisted stretches for chronic pain, injuries, or post-injury recovery.",
-        "duration":  60,
-        "instructors":  [
-                            "diana-cherkashin"
-                        ],
-        "price":  0,
-        "icon":  "💪"
+        "id": "lower-body-assisted-stretch",
+        "name": "Lower Body Assisted Stretch",
+        "category": "private",
+        "description": "Focused stretching for hips, hamstrings, quads, calves, feet and lower back. Ideal for runners, athletes, or anyone with tight legs and hips.",
+        "duration": 45,
+        "instructors": ["diana-cherkashin"],
+        "price": 0,
+        "icon": "🧘"
     },
     {
-        "id":  "flexibility-mobility",
-        "name":  "Flexibility \u0026 Mobility Training",
-        "category":  "private",
-        "description":  "Tailored sessions for performance and functional movement.",
-        "duration":  60,
-        "instructors":  [
-                            "diana-cherkashin"
-                        ],
-        "price":  0,
-        "icon":  "🧘"
+        "id": "upper-body-assisted-stretch",
+        "name": "Upper Body Assisted Stretch",
+        "category": "private",
+        "description": "A targeted stretch session for shoulders, chest, back, and arms. Perfect for desk workers, athletes, and anyone with upper body stiffness who wants to enhance upper body mobility and posture.",
+        "duration": 45,
+        "instructors": ["diana-cherkashin"],
+        "price": 0,
+        "icon": "💪"
     },
     {
-        "id":  "bodyweight-workouts",
-        "name":  "Bodyweight Workouts",
-        "category":  "private",
-        "description":  "Guided routines to improve strength, balance, and flexibility.",
-        "duration":  60,
-        "instructors":  [
-                            "diana-cherkashin"
-                        ],
-        "price":  0,
-        "icon":  "🏋️"
+        "id": "full-body-assisted-stretch",
+        "name": "Full Body Assisted Stretch",
+        "category": "private",
+        "description": "A follow-up session for returning clients. A complete head-to-toe stretch designed to improve overall mobility, posture, and recovery. Perfect for anyone seeking a full reset, better alignment, and a deep sense of relaxation.",
+        "duration": 60,
+        "instructors": ["diana-cherkashin"],
+        "price": 0,
+        "icon": "🌿"
     },
     {
-        "id":  "massotherapy",
-        "name":  "Massotherapy",
-        "category":  "private",
-        "description":  "Deep tissue, sports-specific, and tool-assisted massage provided by Nadia Cherkashin. Insurance receipts available for massage therapy sessions.",
-        "duration":  60,
-        "instructors":  [
-                            "nadia-cherkashin"
-                        ],
-        "price":  160,
-        "icon":  "💆"
+        "id": "duo-stretch-session",
+        "name": "Duo Stretch Session",
+        "category": "private",
+        "description": "Bring a partner — your significant other, best friend, workout buddy, or anyone you'd like to share a wellness experience with. This personalized two-person stretch session is designed to improve flexibility, release tension, and support recovery. Each session is tailored to your individual needs, taking into account any injuries, physical limitations, or mobility goals. You'll both receive focused, hands-on assisted stretching in a relaxed and supportive environment. Great for post-workout recovery, injury prevention, or simply feeling your best together.",
+        "duration": 60,
+        "instructors": ["diana-cherkashin"],
+        "price": 0,
+        "icon": "🤝"
     },
     {
-        "id":  "stretching-mobility-class",
-        "name":  "Stretching, Mobility \u0026 Flexibility",
-        "category":  "group",
-        "description":  "Group class focused on full-body stretch, mobility work, and flexibility gains. Tuesdays 7:00 PM \u0026 Sundays 1:30 PM.",
-        "duration":  55,
-        "instructors":  [
-                            "diana-cherkashin"
-                        ],
-        "price":  32,
-        "icon":  "🧩"
+        "id": "massotherapy",
+        "name": "Massotherapy",
+        "category": "private",
+        "description": "Deep tissue, sports-specific, and tool-assisted massage provided by Nadia Cherkashin. Insurance receipts available for massage therapy sessions.",
+        "duration": 60,
+        "instructors": ["nadia-cherkashin"],
+        "price": 160,
+        "icon": "💆"
     },
     {
-        "id":  "mat-pilates",
-        "name":  "Mat Pilates",
-        "category":  "group",
-        "description":  "Classical mat-based Pilates for core strength, posture, and body alignment. Mondays 6:00 PM with Jess Moryoussef — Tuesdays 6:00 PM with Diana Cherkashin.",
-        "duration":  55,
-        "instructors":  [
-                            "diana-cherkashin",
-                            "jess-moryoussef"
-                        ],
-        "price":  22,
-        "icon":  "🪷"
+        "id": "stretching-mobility-class",
+        "name": "Stretching, Mobility & Flexibility",
+        "category": "group",
+        "description": "Group class focused on full-body stretch, mobility work, and flexibility gains. Tuesdays 7:00 PM & Sundays 1:30 PM.",
+        "duration": 55,
+        "instructors": ["diana-cherkashin"],
+        "price": 32,
+        "icon": "🧩"
     },
     {
-        "id":  "workshops",
-        "name":  "Workshops",
-        "category":  "group",
-        "description":  "Specialized sessions focusing on specific skills — splits, backbends, and mobility milestones. Themes vary each session.",
-        "duration":  90,
-        "instructors":  [
-                            "diana-cherkashin"
-                        ],
-        "price":  0,
-        "icon":  "🌟"
+        "id": "mat-pilates",
+        "name": "Mat Pilates",
+        "category": "group",
+        "description": "Classical mat-based Pilates for core strength, posture, and body alignment. Mondays 6:00 PM with Jess Moryoussef — Tuesdays 6:00 PM with Diana Cherkashin.",
+        "duration": 55,
+        "instructors": ["diana-cherkashin", "jess-moryoussef"],
+        "price": 22,
+        "icon": "🪷"
     },
     {
-        "id":  "kids-gymnastics",
-        "name":  "Gymnastics for Kids",
-        "category":  "group",
-        "description":  "Fun gymnastics fundamentals for children — building coordination, strength, and confidence through movement.",
-        "duration":  45,
-        "instructors":  [
-                            "diana-cherkashin"
-                        ],
-        "price":  0,
-        "icon":  "🤾"
+        "id": "workshops",
+        "name": "Workshops",
+        "category": "group",
+        "description": "Specialized sessions focusing on specific skills — splits, backbends, and mobility milestones. Themes vary each session.",
+        "duration": 90,
+        "instructors": ["diana-cherkashin"],
+        "price": 0,
+        "icon": "🌟"
     },
     {
-        "id":  "belly-dance",
-        "name":  "Belly Dance Classes",
-        "category":  "dance",
-        "description":  "Group belly dance classes for all levels — expressive, fun, and empowering. Offered through Dance Academy N.",
-        "duration":  55,
-        "instructors":  [
-                            "dance-academy-n"
-                        ],
-        "price":  0,
-        "icon":  "💃"
+        "id": "kids-gymnastics",
+        "name": "Gymnastics for Kids",
+        "category": "group",
+        "description": "Fun gymnastics fundamentals for children — building coordination, strength, and confidence through movement.",
+        "duration": 45,
+        "instructors": ["diana-cherkashin"],
+        "price": 0,
+        "icon": "🤾"
     },
     {
-        "id":  "dance-workshops",
-        "name":  "Dance Workshops",
-        "category":  "dance",
-        "description":  "Themed dance workshops covering various styles and techniques. Offered through Dance Academy N.",
-        "duration":  90,
-        "instructors":  [
-                            "dance-academy-n"
-                        ],
-        "price":  0,
-        "icon":  "🎭"
+        "id": "belly-dance",
+        "name": "Belly Dance Classes",
+        "category": "dance",
+        "description": "Group belly dance classes for all levels — expressive, fun, and empowering. Offered through Dance Academy N.",
+        "duration": 55,
+        "instructors": ["dance-academy-n"],
+        "price": 0,
+        "icon": "💃"
     },
     {
-        "id":  "performances",
-        "name":  "Performances \u0026 Events",
-        "category":  "dance",
-        "description":  "Professional belly dance performances for parties, weddings, and birthday celebrations. Contact us to book Dance Academy N for your event.",
-        "duration":  60,
-        "instructors":  [
-                            "dance-academy-n"
-                        ],
-        "price":  0,
-        "icon":  "🎉"
+        "id": "dance-workshops",
+        "name": "Dance Workshops",
+        "category": "dance",
+        "description": "Themed dance workshops covering various styles and techniques. Offered through Dance Academy N.",
+        "duration": 90,
+        "instructors": ["dance-academy-n"],
+        "price": 0,
+        "icon": "🎭"
     },
     {
-        "id":  "kids-dance",
-        "name":  "Children\u0027s Dance Classes",
-        "category":  "dance",
-        "description":  "Dance classes for children including contemporary, ballet, jazz, and acrogym. Offered through Dance Academy N.",
-        "duration":  45,
-        "instructors":  [
-                            "dance-academy-n"
-                        ],
-        "price":  0,
-        "icon":  "🩰"
+        "id": "performances",
+        "name": "Performances & Events",
+        "category": "dance",
+        "description": "Professional belly dance performances for parties, weddings, and birthday celebrations. Contact us to book Dance Academy N for your event.",
+        "duration": 60,
+        "instructors": ["dance-academy-n"],
+        "price": 0,
+        "icon": "🎉"
+    },
+    {
+        "id": "kids-dance",
+        "name": "Children's Dance Classes",
+        "category": "dance",
+        "description": "Dance classes for children including contemporary, ballet, jazz, and acrogym. Offered through Dance Academy N.",
+        "duration": 45,
+        "instructors": ["dance-academy-n"],
+        "price": 0,
+        "icon": "🩰"
     }
 ]

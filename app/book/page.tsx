@@ -38,15 +38,15 @@ function ProgressBar({ step }: { step: number }) {
               className="w-8 h-8 rounded-full flex items-center justify-center text-sm font-semibold mb-1 transition-all"
               style={
                 i + 1 < step
-                  ? { backgroundColor: '#c9a35d', color: '#0d0804' }
+                  ? { backgroundColor: '#BFA170', color: '#0d0804' }
                   : i + 1 === step
                   ? {
                       backgroundColor: '#f5f0e8',
                       color: '#1c1008',
-                      boxShadow: '0 0 0 4px rgba(201,163,93,0.25)',
+                      boxShadow: '0 0 0 4px rgba(191,161,112,0.25)',
                     }
                   : {
-                      backgroundColor: 'rgba(201,163,93,0.12)',
+                      backgroundColor: 'rgba(191,161,112,0.12)',
                       color: 'rgba(245,240,232,0.55)',
                     }
               }
@@ -68,11 +68,11 @@ function ProgressBar({ step }: { step: number }) {
       </div>
       <div
         className="h-2 rounded-full overflow-hidden"
-        style={{ backgroundColor: 'rgba(201,163,93,0.15)' }}
+        style={{ backgroundColor: 'rgba(191,161,112,0.15)' }}
       >
         <div
           className="h-full rounded-full transition-all duration-500"
-          style={{ width: `${pct}%`, backgroundColor: '#c9a35d' }}
+          style={{ width: `${pct}%`, backgroundColor: '#BFA170' }}
         />
       </div>
     </div>
@@ -110,9 +110,9 @@ function Step1({ booking, onSelect }: { booking: BookingState; onSelect: (s: Ser
               className="text-left p-5 rounded-xl border-2 transition-all duration-200 hover:shadow-md"
               style={
                 booking.service?.id === s.id
-                  ? { borderColor: '#c9a35d', backgroundColor: 'rgba(201,163,93,0.1)' }
+                  ? { borderColor: '#BFA170', backgroundColor: 'rgba(191,161,112,0.1)' }
                   : {
-                      borderColor: 'rgba(201,163,93,0.2)',
+                      borderColor: 'rgba(191,161,112,0.2)',
                       backgroundColor: '#1c1008',
                     }
               }
@@ -131,7 +131,7 @@ function Step1({ booking, onSelect }: { booking: BookingState; onSelect: (s: Ser
               </div>
               <div className="flex gap-4 text-xs" style={{ color: 'rgba(245,240,232,0.55)' }}>
                 <span>{s.duration} min</span>
-                <span className="font-medium" style={{ color: '#c9a35d' }}>
+                <span className="font-medium" style={{ color: '#BFA170' }}>
                   ${s.price}
                 </span>
               </div>
@@ -155,9 +155,9 @@ function Step1({ booking, onSelect }: { booking: BookingState; onSelect: (s: Ser
               className="text-left p-5 rounded-xl border-2 transition-all duration-200 hover:shadow-md"
               style={
                 booking.service?.id === s.id
-                  ? { borderColor: '#c9a35d', backgroundColor: 'rgba(201,163,93,0.1)' }
+                  ? { borderColor: '#BFA170', backgroundColor: 'rgba(191,161,112,0.1)' }
                   : {
-                      borderColor: 'rgba(201,163,93,0.2)',
+                      borderColor: 'rgba(191,161,112,0.2)',
                       backgroundColor: '#1c1008',
                     }
               }
@@ -176,7 +176,7 @@ function Step1({ booking, onSelect }: { booking: BookingState; onSelect: (s: Ser
               </div>
               <div className="flex gap-4 text-xs" style={{ color: 'rgba(245,240,232,0.55)' }}>
                 <span>{s.duration} min</span>
-                <span className="font-medium" style={{ color: '#c9a35d' }}>
+                <span className="font-medium" style={{ color: '#BFA170' }}>
                   ${s.price}
                 </span>
               </div>
@@ -213,9 +213,9 @@ function Step2({ booking, onSelect }: { booking: BookingState; onSelect: (i: Ins
             className="text-left p-5 rounded-xl border-2 transition-all duration-200 hover:shadow-md"
             style={
               booking.instructor?.id === instructor.id
-                ? { borderColor: '#c9a35d', backgroundColor: 'rgba(201,163,93,0.1)' }
+                ? { borderColor: '#BFA170', backgroundColor: 'rgba(191,161,112,0.1)' }
                 : {
-                    borderColor: 'rgba(201,163,93,0.2)',
+                    borderColor: 'rgba(191,161,112,0.2)',
                     backgroundColor: '#1c1008',
                   }
             }
@@ -237,7 +237,7 @@ function Step2({ booking, onSelect }: { booking: BookingState; onSelect: (i: Ins
                 >
                   {instructor.name}
                 </p>
-                <p className="text-xs" style={{ color: '#c9a35d' }}>
+                <p className="text-xs" style={{ color: '#BFA170' }}>
                   {instructor.specialty}
                 </p>
               </div>
@@ -284,12 +284,12 @@ function Step3({ booking, onChange }: { booking: BookingState; onChange: (date: 
           className="w-full px-4 py-3 rounded-xl border-2 text-sm transition-colors focus:outline-none"
           style={{
             backgroundColor: '#241608',
-            borderColor: 'rgba(201,163,93,0.3)',
+            borderColor: 'rgba(191,161,112,0.3)',
             color: '#f5f0e8',
           }}
         />
         {booking.date && (
-          <p className="mt-3 text-sm" style={{ color: '#c9a35d' }}>
+          <p className="mt-3 text-sm" style={{ color: '#BFA170' }}>
             ✓ Selected:{' '}
             {new Date(booking.date + 'T12:00:00').toLocaleDateString('en-US', {
               weekday: 'long',
@@ -302,7 +302,7 @@ function Step3({ booking, onChange }: { booking: BookingState; onChange: (date: 
       </div>
       <div
         className="mt-8 p-5 rounded-xl"
-        style={{ backgroundColor: 'rgba(201,163,93,0.08)', border: '1px solid rgba(201,163,93,0.15)' }}
+        style={{ backgroundColor: 'rgba(191,161,112,0.08)', border: '1px solid rgba(191,161,112,0.15)' }}
       >
         <h3 className="text-sm font-semibold mb-2" style={{ color: '#f5f0e8' }}>
           Good to know
@@ -352,16 +352,16 @@ function Step4({ booking, onChange }: { booking: BookingState; onChange: (time: 
               style={
                 isUnavailable
                   ? {
-                      backgroundColor: 'rgba(201,163,93,0.05)',
+                      backgroundColor: 'rgba(191,161,112,0.05)',
                       color: 'rgba(245,240,232,0.25)',
                       cursor: 'not-allowed',
                       textDecoration: 'line-through',
                     }
                   : isSelected
-                  ? { backgroundColor: '#c9a35d', color: '#0d0804' }
+                  ? { backgroundColor: '#BFA170', color: '#0d0804' }
                   : {
                       backgroundColor: '#241608',
-                      border: '2px solid rgba(201,163,93,0.25)',
+                      border: '2px solid rgba(191,161,112,0.25)',
                       color: '#f5f0e8',
                     }
               }
@@ -400,7 +400,7 @@ function Step5({
 
   const inputStyle = {
     backgroundColor: '#241608',
-    borderColor: 'rgba(201,163,93,0.3)',
+    borderColor: 'rgba(191,161,112,0.3)',
     color: '#f5f0e8',
   };
 
@@ -419,7 +419,7 @@ function Step5({
       {/* Booking summary */}
       <div
         className="rounded-2xl p-6 mb-8 space-y-3"
-        style={{ backgroundColor: 'rgba(201,163,93,0.08)', border: '1px solid rgba(201,163,93,0.18)' }}
+        style={{ backgroundColor: 'rgba(191,161,112,0.08)', border: '1px solid rgba(191,161,112,0.18)' }}
       >
         <h3
           className="text-xs font-semibold uppercase tracking-wider mb-4"
@@ -449,7 +449,7 @@ function Step5({
             className="block text-sm font-medium mb-1.5"
             style={{ color: 'rgba(245,240,232,0.85)' }}
           >
-            Full Name <span style={{ color: '#e8d5a8' }}>*</span>
+            Full Name <span style={{ color: '#D4BFA0' }}>*</span>
           </label>
           <input
             type="text"
@@ -465,7 +465,7 @@ function Step5({
             className="block text-sm font-medium mb-1.5"
             style={{ color: 'rgba(245,240,232,0.85)' }}
           >
-            Email Address <span style={{ color: '#e8d5a8' }}>*</span>
+            Email Address <span style={{ color: '#D4BFA0' }}>*</span>
           </label>
           <input
             type="email"
@@ -514,7 +514,7 @@ function Step6({ booking }: { booking: BookingState }) {
     <div className="text-center py-8">
       <div
         className="w-20 h-20 rounded-full flex items-center justify-center text-3xl mx-auto mb-6 shadow-lg"
-        style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+        style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
       >
         ✓
       </div>
@@ -535,8 +535,8 @@ function Step6({ booking }: { booking: BookingState }) {
       <div
         className="rounded-2xl p-6 max-w-sm mx-auto mb-8 text-left space-y-3"
         style={{
-          backgroundColor: 'rgba(201,163,93,0.08)',
-          border: '1px solid rgba(201,163,93,0.18)',
+          backgroundColor: 'rgba(191,161,112,0.08)',
+          border: '1px solid rgba(191,161,112,0.18)',
         }}
       >
         {[
@@ -560,14 +560,14 @@ function Step6({ booking }: { booking: BookingState }) {
         <a
           href="/"
           className="inline-flex items-center justify-center px-8 py-3 rounded-full font-medium transition-colors"
-          style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+          style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
         >
           Back to Home
         </a>
         <a
           href="/schedule"
           className="inline-flex items-center justify-center border-2 px-8 py-3 rounded-full font-medium transition-all"
-          style={{ borderColor: '#c9a35d', color: '#c9a35d' }}
+          style={{ borderColor: '#BFA170', color: '#BFA170' }}
         >
           View Schedule
         </a>
@@ -675,7 +675,7 @@ function BookForm() {
         className="rounded-2xl p-6 md:p-10"
         style={{
           backgroundColor: '#241608',
-          border: '1px solid rgba(201,163,93,0.18)',
+          border: '1px solid rgba(191,161,112,0.18)',
         }}
       >
         {step === 1 && (
@@ -703,7 +703,7 @@ function BookForm() {
         {step <= TOTAL_STEPS && (
           <div
             className="mt-10 pt-6"
-            style={{ borderTop: '1px solid rgba(201,163,93,0.15)' }}
+            style={{ borderTop: '1px solid rgba(191,161,112,0.15)' }}
           >
             {submitError && (
               <div
@@ -723,7 +723,7 @@ function BookForm() {
                 disabled={step === 1 || isSubmitting}
                 className="px-6 py-2.5 rounded-full text-sm font-medium border-2 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
                 style={{
-                  borderColor: 'rgba(201,163,93,0.3)',
+                  borderColor: 'rgba(191,161,112,0.3)',
                   color: 'rgba(245,240,232,0.65)',
                 }}
               >
@@ -733,7 +733,7 @@ function BookForm() {
                 onClick={handleNext}
                 disabled={!canAdvance() || isSubmitting}
                 className="px-8 py-2.5 rounded-full text-sm font-medium transition-colors disabled:opacity-40 disabled:cursor-not-allowed shadow-sm"
-                style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+                style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
               >
                 {step === TOTAL_STEPS
                   ? isSubmitting
@@ -757,7 +757,7 @@ export default function BookPage() {
         <div className="max-w-7xl mx-auto text-center">
           <p
             className="text-sm font-semibold uppercase tracking-[0.2em] mb-3"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             Reserve Your Spot
           </p>

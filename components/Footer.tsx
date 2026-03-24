@@ -19,7 +19,7 @@ export default function Footer() {
             <div className="flex items-center gap-2 mb-4">
               <div
                 className="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold"
-                style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+                style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
               >
                 P
               </div>
@@ -46,7 +46,7 @@ export default function Footer() {
                   aria-label={s}
                   className="w-9 h-9 rounded-full flex items-center justify-center text-xs transition-colors"
                   style={{
-                    border: '1px solid rgba(201,163,93,0.3)',
+                    border: '1px solid rgba(191,161,112,0.3)',
                     color: 'rgba(245,240,232,0.55)',
                   }}
                 >
@@ -128,7 +128,7 @@ export default function Footer() {
 
         <div
           className="mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2"
-          style={{ borderTop: '1px solid rgba(201,163,93,0.15)' }}
+          style={{ borderTop: '1px solid rgba(191,161,112,0.15)' }}
         >
           <p className="text-xs" style={{ color: 'rgba(245,240,232,0.4)' }}>
             © {new Date().getFullYear()} Pro Stretch Studio. All rights reserved.

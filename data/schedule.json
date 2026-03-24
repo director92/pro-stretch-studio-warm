@@ -46,5 +46,29 @@
     "duration": 55,
     "spotsLeft": 12,
     "serviceId": "stretching-mobility-class"
+  },
+  {
+    "id": "wed-belly-dance",
+    "day": "Wednesday",
+    "time": "6:00 PM",
+    "className": "Belly Dance Classes",
+    "instructor": "Nadia Cherkashin",
+    "instructorId": "dance-academy-n",
+    "category": "belly-dancing",
+    "duration": 55,
+    "spotsLeft": 12,
+    "serviceId": "belly-dance"
+  },
+  {
+    "id": "sat-belly-dance",
+    "day": "Saturday",
+    "time": "11:00 AM",
+    "className": "Belly Dance Classes",
+    "instructor": "Nadia Cherkashin",
+    "instructorId": "dance-academy-n",
+    "category": "belly-dancing",
+    "duration": 55,
+    "spotsLeft": 12,
+    "serviceId": "belly-dance"
   }
 ]

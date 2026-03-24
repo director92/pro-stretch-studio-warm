@@ -3,12 +3,12 @@
 @theme {
   --color-cream: #1c1008;
   --color-cream-dark: #150e06;
-  --color-sage: #c9a35d;
-  --color-sage-dark: #a8833a;
+  --color-sage: #BFA170;
+  --color-sage-dark: #9E8455;
   --color-sage-light: rgba(245,240,232,0.65);
-  --color-rose: #c9a35d;
-  --color-rose-dark: #a8833a;
-  --color-rose-light: #e8d5a8;
+  --color-rose: #BFA170;
+  --color-rose-dark: #9E8455;
+  --color-rose-light: #D4BFA0;
   --color-charcoal: #f5f0e8;
   --color-warm-gray: rgba(245,240,232,0.65);
 
@@ -51,6 +51,6 @@ html {
 
 /* Custom focus styles */
 *:focus-visible {
-  outline: 2px solid #c9a35d;
+  outline: 2px solid #BFA170;
   outline-offset: 2px;
 }

@@ -22,7 +22,7 @@ export default function Navigation() {
       className="sticky top-0 z-50 backdrop-blur-sm shadow-sm"
       style={{
         backgroundColor: 'rgba(28,16,8,0.97)',
-        borderBottom: '1px solid rgba(201,163,93,0.18)',
+        borderBottom: '1px solid rgba(191,161,112,0.18)',
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -31,7 +31,7 @@ export default function Navigation() {
           <Link href="/" className="flex items-center gap-2 group">
             <div
               className="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold tracking-wider"
-              style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+              style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
             >
               PS
             </div>
@@ -55,12 +55,12 @@ export default function Navigation() {
                 className="px-4 py-2 rounded-full text-sm font-medium transition-all duration-200"
                 style={
                   pathname === link.href
-                    ? { backgroundColor: '#c9a35d', color: '#0d0804' }
+                    ? { backgroundColor: '#BFA170', color: '#0d0804' }
                     : { color: 'rgba(245,240,232,0.75)' }
                 }
                 onMouseEnter={(e) => {
                   if (pathname !== link.href) {
-                    (e.target as HTMLElement).style.color = '#c9a35d';
+                    (e.target as HTMLElement).style.color = '#BFA170';
                   }
                 }}
                 onMouseLeave={(e) => {
@@ -79,7 +79,7 @@ export default function Navigation() {
             <Link
               href="/book"
               className="px-5 py-2.5 rounded-full text-sm font-medium transition-colors duration-200 shadow-sm"
-              style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+              style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
             >
               Book a Session
             </Link>
@@ -124,7 +124,7 @@ export default function Navigation() {
           className="px-4 py-4 flex flex-col gap-1"
           style={{
             backgroundColor: '#1c1008',
-            borderTop: '1px solid rgba(201,163,93,0.18)',
+            borderTop: '1px solid rgba(191,161,112,0.18)',
           }}
         >
           {navLinks.map((link) => (
@@ -135,7 +135,7 @@ export default function Navigation() {
               className="px-4 py-3 rounded-xl text-sm font-medium transition-colors"
               style={
                 pathname === link.href
-                  ? { backgroundColor: '#c9a35d', color: '#0d0804' }
+                  ? { backgroundColor: '#BFA170', color: '#0d0804' }
                   : { color: 'rgba(245,240,232,0.75)' }
               }
             >
@@ -146,7 +146,7 @@ export default function Navigation() {
             href="/book"
             onClick={() => setMenuOpen(false)}
             className="mt-2 px-4 py-3 rounded-xl text-sm font-medium text-center transition-colors"
-            style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+            style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
           >
             Book a Session
           </Link>

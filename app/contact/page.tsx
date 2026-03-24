@@ -9,7 +9,7 @@ const hours = [
 
 const inputBase: React.CSSProperties = {
   backgroundColor: '#241608',
-  borderColor: 'rgba(201,163,93,0.3)',
+  borderColor: 'rgba(191,161,112,0.3)',
   color: '#f5f0e8',
 };
 
@@ -45,7 +45,7 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto text-center">
           <p
             className="text-sm font-semibold uppercase tracking-[0.2em] mb-3"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             Reach Out
           </p>
@@ -71,12 +71,12 @@ export default function ContactPage() {
                 className="rounded-2xl p-10 text-center"
                 style={{
                   backgroundColor: '#241608',
-                  border: '1px solid rgba(201,163,93,0.18)',
+                  border: '1px solid rgba(191,161,112,0.18)',
                 }}
               >
                 <div
                   className="w-16 h-16 rounded-full flex items-center justify-center text-2xl mx-auto mb-5 shadow-md"
-                  style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+                  style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
                 >
                   ✓
                 </div>
@@ -100,7 +100,7 @@ export default function ContactPage() {
                     setForm({ name: '', email: '', subject: '', message: '' });
                   }}
                   className="text-sm font-medium transition-colors"
-                  style={{ color: '#c9a35d' }}
+                  style={{ color: '#BFA170' }}
                 >
                   Send another message
                 </button>
@@ -111,7 +111,7 @@ export default function ContactPage() {
                 className="rounded-2xl p-8"
                 style={{
                   backgroundColor: '#241608',
-                  border: '1px solid rgba(201,163,93,0.18)',
+                  border: '1px solid rgba(191,161,112,0.18)',
                 }}
               >
                 <h2
@@ -126,7 +126,7 @@ export default function ContactPage() {
                       className="block text-sm font-medium mb-1.5"
                       style={{ color: 'rgba(245,240,232,0.85)' }}
                     >
-                      Name <span style={{ color: '#e8d5a8' }}>*</span>
+                      Name <span style={{ color: '#D4BFA0' }}>*</span>
                     </label>
                     <input
                       type="text"
@@ -151,7 +151,7 @@ export default function ContactPage() {
                       className="block text-sm font-medium mb-1.5"
                       style={{ color: 'rgba(245,240,232,0.85)' }}
                     >
-                      Email <span style={{ color: '#e8d5a8' }}>*</span>
+                      Email <span style={{ color: '#D4BFA0' }}>*</span>
                     </label>
                     <input
                       type="email"
@@ -193,7 +193,7 @@ export default function ContactPage() {
                     className="block text-sm font-medium mb-1.5"
                     style={{ color: 'rgba(245,240,232,0.85)' }}
                   >
-                    Message <span style={{ color: '#e8d5a8' }}>*</span>
+                    Message <span style={{ color: '#D4BFA0' }}>*</span>
                   </label>
                   <textarea
                     value={form.message}
@@ -216,7 +216,7 @@ export default function ContactPage() {
                 <button
                   type="submit"
                   className="w-full py-3.5 rounded-xl font-medium transition-colors shadow-sm"
-                  style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+                  style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
                 >
                   Send Message
                 </button>
@@ -231,7 +231,7 @@ export default function ContactPage() {
               className="rounded-2xl p-6"
               style={{
                 backgroundColor: '#241608',
-                border: '1px solid rgba(201,163,93,0.18)',
+                border: '1px solid rgba(191,161,112,0.18)',
               }}
             >
               <h3
@@ -248,19 +248,19 @@ export default function ContactPage() {
                 <p>Montréal, QC H4P 1W7</p>
                 <div
                   className="pt-3"
-                  style={{ borderTop: '1px solid rgba(201,163,93,0.15)' }}
+                  style={{ borderTop: '1px solid rgba(191,161,112,0.15)' }}
                 >
                   <a
                     href="tel:+14388281829"
                     className="block mb-1 transition-colors"
-                    style={{ color: '#c9a35d' }}
+                    style={{ color: '#BFA170' }}
                   >
                     (438) 828-1829
                   </a>
                   <a
                     href="mailto:hello@prostretch.mtl.com"
                     className="block transition-colors"
-                    style={{ color: '#c9a35d' }}
+                    style={{ color: '#BFA170' }}
                   >
                     hello@prostretch.mtl.com
                   </a>
@@ -273,7 +273,7 @@ export default function ContactPage() {
               className="rounded-2xl p-6"
               style={{
                 backgroundColor: '#241608',
-                border: '1px solid rgba(201,163,93,0.18)',
+                border: '1px solid rgba(191,161,112,0.18)',
               }}
             >
               <h3
@@ -299,7 +299,7 @@ export default function ContactPage() {
               className="rounded-2xl p-6"
               style={{
                 backgroundColor: '#241608',
-                border: '1px solid rgba(201,163,93,0.18)',
+                border: '1px solid rgba(191,161,112,0.18)',
               }}
             >
               <h3
@@ -318,7 +318,7 @@ export default function ContactPage() {
                     href="#"
                     className="flex-1 py-3 rounded-xl text-center text-xs font-medium transition-colors"
                     style={{
-                      border: '1px solid rgba(201,163,93,0.2)',
+                      border: '1px solid rgba(191,161,112,0.2)',
                       color: 'rgba(245,240,232,0.65)',
                     }}
                   >
@@ -334,7 +334,7 @@ export default function ContactPage() {
               className="rounded-2xl p-6"
               style={{
                 backgroundColor: '#241608',
-                border: '1px solid rgba(201,163,93,0.35)',
+                border: '1px solid rgba(191,161,112,0.35)',
               }}
             >
               <h3
@@ -349,7 +349,7 @@ export default function ContactPage() {
               <a
                 href="/book"
                 className="inline-flex items-center justify-center w-full py-2.5 rounded-xl text-sm font-medium transition-colors"
-                style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+                style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
               >
                 Book Online →
               </a>

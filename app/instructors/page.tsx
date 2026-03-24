@@ -10,7 +10,7 @@ export default function InstructorsPage() {
         <div className="max-w-7xl mx-auto text-center">
           <p
             className="text-sm font-semibold uppercase tracking-[0.2em] mb-3"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             The Team
           </p>
@@ -40,7 +40,7 @@ export default function InstructorsPage() {
                 className="rounded-2xl p-8 hover:shadow-md transition-shadow duration-200"
                 style={{
                   backgroundColor: '#241608',
-                  border: '1px solid rgba(201,163,93,0.18)',
+                  border: '1px solid rgba(191,161,112,0.18)',
                 }}
               >
                 <div className="flex items-start gap-6 mb-6">
@@ -61,7 +61,7 @@ export default function InstructorsPage() {
                     >
                       {instructor.name}
                     </h2>
-                    <p className="font-medium text-sm" style={{ color: '#c9a35d' }}>
+                    <p className="font-medium text-sm" style={{ color: '#BFA170' }}>
                       {instructor.specialty}
                     </p>
                   </div>
@@ -88,9 +88,9 @@ export default function InstructorsPage() {
                         key={s.id}
                         className="text-xs px-3 py-1.5 rounded-full"
                         style={{
-                          border: '1px solid rgba(201,163,93,0.2)',
-                          backgroundColor: 'rgba(201,163,93,0.08)',
-                          color: '#e8d5a8',
+                          border: '1px solid rgba(191,161,112,0.2)',
+                          backgroundColor: 'rgba(191,161,112,0.08)',
+                          color: '#D4BFA0',
                         }}
                       >
                         {s.name}
@@ -102,7 +102,7 @@ export default function InstructorsPage() {
                 <Link
                   href={`/book?instructor=${instructor.id}`}
                   className="inline-flex items-center justify-center w-full py-3 rounded-xl text-sm font-medium transition-all duration-200"
-                  style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+                  style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
                 >
                   Book with {instructor.name.split(' ')[0]}
                 </Link>
@@ -132,7 +132,7 @@ export default function InstructorsPage() {
           <Link
             href="/contact"
             className="inline-flex items-center justify-center px-8 py-4 rounded-full font-medium transition-colors"
-            style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+            style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
           >
             Get in Touch
           </Link>

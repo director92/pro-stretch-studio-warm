@@ -2,6 +2,24 @@ import Link from 'next/link';
 import { services } from '@/data/services';
 import { instructors } from '@/data/instructors';
 import { schedule } from '@/data/schedule';
+import { Sparkles, HeartPulse, Waves, Zap, Hand, Users, Flower2, Star, Baby, Music4, Theater, PartyPopper, Ribbon } from 'lucide-react';
+
+const serviceIcons: Record<string, React.ReactNode> = {
+  'assisted-stretching-initial':  <Sparkles size={22} strokeWidth={1.5} />,
+  'lower-body-assisted-stretch':  <Waves size={22} strokeWidth={1.5} />,
+  'upper-body-assisted-stretch':  <Zap size={22} strokeWidth={1.5} />,
+  'full-body-assisted-stretch':   <Ribbon size={22} strokeWidth={1.5} />,
+  'duo-stretch-session':          <Users size={22} strokeWidth={1.5} />,
+  'massotherapy':                 <Hand size={22} strokeWidth={1.5} />,
+  'stretching-mobility-class':    <Ribbon size={22} strokeWidth={1.5} />,
+  'mat-pilates':                  <Flower2 size={22} strokeWidth={1.5} />,
+  'workshops':                    <Star size={22} strokeWidth={1.5} />,
+  'kids-gymnastics':              <Baby size={22} strokeWidth={1.5} />,
+  'belly-dance':                  <Music4 size={22} strokeWidth={1.5} />,
+  'dance-workshops':              <Theater size={22} strokeWidth={1.5} />,
+  'performances':                 <PartyPopper size={22} strokeWidth={1.5} />,
+  'kids-dance':                   <Users size={22} strokeWidth={1.5} />,
+};
 
 const categoryLabels: Record<string, string> = {
   pilates: 'Pilates',
@@ -33,14 +51,14 @@ export default function Home() {
           className="absolute inset-0 opacity-10"
           style={{
             backgroundImage:
-              'radial-gradient(circle at 20% 50%, #c9a35d 0%, transparent 50%), radial-gradient(circle at 80% 20%, #a8833a 0%, transparent 50%)',
+              'radial-gradient(circle at 20% 50%, #BFA170 0%, transparent 50%), radial-gradient(circle at 80% 20%, #9E8455 0%, transparent 50%)',
           }}
         />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-36">
           <div className="max-w-3xl">
             <p
               className="text-sm font-semibold uppercase tracking-[0.2em] mb-4"
-              style={{ color: '#c9a35d' }}
+              style={{ color: '#BFA170' }}
             >
               Boutique Wellness Studio
             </p>
@@ -52,7 +70,7 @@ export default function Home() {
               }}
             >
               Move.{' '}
-              <span style={{ color: '#c9a35d' }}>Breathe.</span>{' '}
+              <span style={{ color: '#BFA170' }}>Breathe.</span>{' '}
               Transform.
             </h1>
             <p
@@ -67,14 +85,14 @@ export default function Home() {
               <Link
                 href="/book"
                 className="inline-flex items-center justify-center px-8 py-4 rounded-full text-base font-medium transition-all duration-200 shadow-md hover:shadow-lg"
-                style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+                style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
               >
                 Book a Session
               </Link>
               <Link
                 href="/schedule"
                 className="inline-flex items-center justify-center border-2 px-8 py-4 rounded-full text-base font-medium transition-all duration-200"
-                style={{ borderColor: '#c9a35d', color: '#c9a35d' }}
+                style={{ borderColor: '#BFA170', color: '#BFA170' }}
               >
                 View Schedule
               </Link>
@@ -87,7 +105,7 @@ export default function Home() {
             className="w-full h-full"
             style={{
               background:
-                'linear-gradient(135deg, transparent 40%, rgba(201,163,93,0.05) 40%)',
+                'linear-gradient(135deg, transparent 40%, rgba(191,161,112,0.05) 40%)',
             }}
           />
         </div>
@@ -100,7 +118,7 @@ export default function Home() {
         <div className="text-center mb-14">
           <p
             className="text-sm font-semibold uppercase tracking-[0.2em] mb-3"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             What We Offer
           </p>
@@ -121,14 +139,14 @@ export default function Home() {
               className="rounded-2xl p-6 hover:shadow-md transition-shadow duration-200 flex flex-col"
               style={{
                 backgroundColor: '#241608',
-                border: '1px solid rgba(201,163,93,0.18)',
+                border: '1px solid rgba(191,161,112,0.18)',
               }}
             >
               <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4"
-                style={{ backgroundColor: 'rgba(201,163,93,0.12)' }}
+                className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
+                style={{ backgroundColor: 'rgba(191,161,112,0.12)', color: '#BFA170' }}
               >
-                {service.icon}
+                {serviceIcons[service.id] ?? <Sparkles size={22} strokeWidth={1.5} />}
               </div>
               <h3
                 className="text-lg mb-2"
@@ -146,7 +164,7 @@ export default function Home() {
                 {service.description.substring(0, 100)}...
               </p>
               <div className="flex items-center justify-between">
-                <span className="font-semibold" style={{ color: '#c9a35d' }}>
+                <span className="font-semibold" style={{ color: '#BFA170' }}>
                   ${service.price}
                 </span>
                 <span className="text-xs" style={{ color: 'rgba(245,240,232,0.55)' }}>
@@ -160,7 +178,7 @@ export default function Home() {
           <Link
             href="/services"
             className="inline-flex items-center gap-2 font-medium transition-colors"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             View all services
             <span aria-hidden>→</span>
@@ -174,7 +192,7 @@ export default function Home() {
           <div className="text-center mb-14">
             <p
               className="text-sm font-semibold uppercase tracking-[0.2em] mb-3"
-              style={{ color: '#c9a35d' }}
+              style={{ color: '#BFA170' }}
             >
               This Week
             </p>
@@ -195,7 +213,7 @@ export default function Home() {
                 className="rounded-xl p-5"
                 style={{
                   backgroundColor: '#241608',
-                  borderLeft: `4px solid ${categoryColors[cls.category] ?? '#c9a35d'}`,
+                  borderLeft: `4px solid ${categoryColors[cls.category] ?? '#BFA170'}`,
                 }}
               >
                 <div className="flex items-start justify-between mb-3">
@@ -219,7 +237,7 @@ export default function Home() {
                   <span
                     className="text-xs px-2 py-1 rounded-full font-medium"
                     style={{
-                      backgroundColor: categoryColors[cls.category] ?? '#c9a35d',
+                      backgroundColor: categoryColors[cls.category] ?? '#BFA170',
                       color: '#fff',
                     }}
                   >
@@ -231,7 +249,7 @@ export default function Home() {
                 </p>
                 <p className="text-xs mt-2" style={{ color: 'rgba(245,240,232,0.55)' }}>
                   {cls.spotsLeft <= 3 ? (
-                    <span style={{ color: '#e8d5a8', fontWeight: 500 }}>
+                    <span style={{ color: '#D4BFA0', fontWeight: 500 }}>
                       {cls.spotsLeft} spots left
                     </span>
                   ) : (
@@ -245,7 +263,7 @@ export default function Home() {
             <Link
               href="/schedule"
               className="inline-flex items-center justify-center px-8 py-4 rounded-full text-sm font-medium transition-colors"
-              style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+              style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
             >
               Full Weekly Schedule
             </Link>
@@ -258,7 +276,7 @@ export default function Home() {
         <div className="text-center mb-14">
           <p
             className="text-sm font-semibold uppercase tracking-[0.2em] mb-3"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             Expert Guidance
           </p>
@@ -290,7 +308,7 @@ export default function Home() {
               >
                 {instructor.name}
               </h3>
-              <p className="text-sm font-medium mb-3" style={{ color: '#c9a35d' }}>
+              <p className="text-sm font-medium mb-3" style={{ color: '#BFA170' }}>
                 {instructor.specialty}
               </p>
               <p className="text-sm leading-relaxed" style={{ color: 'rgba(245,240,232,0.65)' }}>
@@ -303,7 +321,7 @@ export default function Home() {
           <Link
             href="/instructors"
             className="inline-flex items-center gap-2 font-medium transition-colors"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             Meet the full team
             <span aria-hidden>→</span>
@@ -314,7 +332,7 @@ export default function Home() {
       {/* Stats */}
       <section
         className="py-16 px-4 sm:px-6 lg:px-8"
-        style={{ backgroundColor: '#241608', borderTop: '1px solid rgba(201,163,93,0.15)', borderBottom: '1px solid rgba(201,163,93,0.15)' }}
+        style={{ backgroundColor: '#241608', borderTop: '1px solid rgba(191,161,112,0.15)', borderBottom: '1px solid rgba(191,161,112,0.15)' }}
       >
         <div className="max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
           {[
@@ -328,7 +346,7 @@ export default function Home() {
                 className="text-4xl md:text-5xl font-bold mb-2"
                 style={{
                   fontFamily: 'var(--font-playfair), Georgia, serif',
-                  color: '#c9a35d',
+                  color: '#BFA170',
                 }}
               >
                 {stat.value}
@@ -349,7 +367,7 @@ export default function Home() {
         <div className="max-w-2xl mx-auto">
           <p
             className="text-sm font-semibold uppercase tracking-[0.2em] mb-4"
-            style={{ color: '#c9a35d' }}
+            style={{ color: '#BFA170' }}
           >
             Ready to begin?
           </p>
@@ -370,14 +388,14 @@ export default function Home() {
             <Link
               href="/book"
               className="inline-flex items-center justify-center px-8 py-4 rounded-full text-base font-medium transition-colors shadow-md"
-              style={{ backgroundColor: '#c9a35d', color: '#0d0804' }}
+              style={{ backgroundColor: '#BFA170', color: '#0d0804' }}
             >
               Book Your First Session
             </Link>
             <Link
               href="/about"
               className="inline-flex items-center justify-center border-2 px-8 py-4 rounded-full text-base font-medium transition-all duration-200"
-              style={{ borderColor: 'rgba(201,163,93,0.5)', color: '#f5f0e8' }}
+              style={{ borderColor: 'rgba(191,161,112,0.5)', color: '#f5f0e8' }}
             >
               Our Story
             </Link>
